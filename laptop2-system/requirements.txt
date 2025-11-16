@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+paho-mqtt
+psycopg2-binary
+python-dotenv
+plotly
+dash
+dash-bootstrap-components
+pandas
+requests
+cffi
+cryptography
+pyopenssl
+websockets
